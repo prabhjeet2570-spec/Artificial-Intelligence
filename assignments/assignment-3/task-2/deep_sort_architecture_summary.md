@@ -22,7 +22,7 @@ $$
 - \(u, v\): center of the bounding box  
 - \(\gamma\): aspect ratio (width / height)  
 - \(h\): height of the box  
-- dotted terms (\(\dot{u}, \dot{v}, \dot{\gamma}, \dot{h}\)): corresponding velocities
+- dotted terms : corresponding velocities
 
 Each Kalman Filter predicts the next location of its corresponding object based on its motion in previous frames, and when a new measurement is available, it updates the prediction using that measurement.
 
@@ -137,11 +137,7 @@ A convolutional neural network (CNN) is used to extract a fixed-length feature v
 
 In the paper, a wide residual network trained on a large-scale person re-identification dataset (with over one million pedestrian images) was used to generate a 128-dimensional feature vector for each image.  
 
-When a new detection appears, its feature is compared with the stored features of each track using cosine distance:
-$$
-d^{(2)}(i, j) = \min \{ 1 - r_j^\top r_k^{(i)} \mid r_k^{(i)} \in \mathcal{R}_i \}
-$$
-This measures how visually similar the new detection is to a past appearance of the track. Lower distance values indicate that the detection likely belongs to the same object.  
+When a new detection appears, its feature is compared with the stored features of each track using cosine distance. This measures how visually similar the new detection is to a past appearance of the track. Lower distance values indicate that the detection likely belongs to the same object.  
 
 By using deep appearance features in addition to motion, the tracker can correctly maintain object identities even when they overlap, disappear briefly, or reappear after occlusion.
 
