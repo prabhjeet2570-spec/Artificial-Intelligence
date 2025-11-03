@@ -222,7 +222,7 @@ The goal is to find the matching configuration that gives the smallest total cos
 As we saw earlier, the cost can be defined as:
 
 $$
-C_{ij} = \lambda \, d^{(1)}(i, j) + (1 - \lambda) \, d^{(2)}(i, j)
+C_{ij} = \lambda \ d^{(1)}(i, j) + (1 - \lambda) \ d^{(2)}(i, j)
 $$
 
 where:  
