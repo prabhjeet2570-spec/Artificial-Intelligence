@@ -1,0 +1,392 @@
+[
+  {
+    "timestamp": "01:06",
+    "key_player": "Andrew Wiggins",
+    "play_type": "Made field goal",
+    "description": "Andrew Wiggins scores a bucket inside."
+  },
+  {
+    "timestamp": "01:33",
+    "key_player": "Klay Thompson",
+    "play_type": "Made three-pointer",
+    "description": "Klay Thompson hits a three-pointer."
+  },
+  {
+    "timestamp": "03:30",
+    "key_player": "Anthony Davis",
+    "play_type": "Shooting Foul",
+    "description": "Anthony Davis steals the pass from Curry and makes a three-pointer. Draymond Green is called for a loose ball foul on the rebound."
+  },
+  {
+    "timestamp": "04:04",
+    "key_player": "Andre Drummond",
+    "play_type": "Block",
+    "description": "Andre Drummond blocks a shot by Draymond Green intended for Kevin Looney."
+  },
+  {
+    "timestamp": "04:26",
+    "key_player": "Baysmore",
+    "play_type": "Made three-pointer",
+    "description": "Baysmore gets the ball from Kevon Looney and makes a three-pointer."
+  },
+  {
+    "timestamp": "05:11",
+    "key_player": "Mark Baysmore",
+    "play_type": "Defensive Stop",
+    "description": "Mark Baysmore defends against a smaller opponent, likely Draymond Green, taking advantage of the Lakers' size disadvantage."
+  },
+  {
+    "timestamp": "06:00",
+    "key_player": "Andrew Wiggins",
+    "play_type": "Made three-pointer",
+    "description": "Andrew Wiggins knocks down a three-pointer after a deflection by Caldwell Pope."
+  },
+  {
+    "timestamp": "06:29",
+    "key_player": "Draymond Green",
+    "play_type": "Rebound",
+    "description": "Draymond Green secures the rebound after James misses a three-pointer."
+  },
+  {
+    "timestamp": "10:02",
+    "key_player": "LeBron James",
+    "play_type": "Shooting Foul",
+    "description": "LeBron draws contact on a move inside and gets fouled, going to the free throw line."
+  },
+  {
+    "timestamp": "11:08",
+    "key_player": "Steph Curry",
+    "play_type": "Made Field Goal",
+    "description": "Steph Curry flips a back shot that goes in for his first field goal of the game."
+  },
+  {
+    "timestamp": "11:24",
+    "key_player": "Caldwell Pope",
+    "play_type": "Made three-pointer",
+    "description": "Caldwell Pope makes a corner three-pointer, knocking it down for the second time."
+  },
+  {
+    "timestamp": "12:34",
+    "key_player": "Caruso",
+    "play_type": "Made three-pointer",
+    "description": "Caruso was wide open and hit a three-pointer."
+  },
+  {
+    "timestamp": "12:45",
+    "key_player": "Draymond Green",
+    "play_type": "Shooting foul",
+    "description": "Draymond Green draws a foul on Andre Drummond and goes to the line."
+  },
+  {
+    "timestamp": "15:37",
+    "key_player": "Steph Curry",
+    "play_type": "Turnover",
+    "description": "Curry commits his second turnover of the sequence."
+  },
+  {
+    "timestamp": "18:16",
+    "key_player": "Steph Curry",
+    "play_type": "Rebound",
+    "description": "Curry grabs a rebound and scores a basket."
+  },
+  {
+    "timestamp": "18:49",
+    "key_player": "Steph Curry",
+    "play_type": "Shooting Foul",
+    "description": "Curry gets inside and draws a foul, resulting in a one-and-one situation."
+  },
+  {
+    "timestamp": "18:39",
+    "key_player": "Kuzma",
+    "play_type": "Offensive Rebound",
+    "description": "Kuzma grabs an offensive rebound after Harrell's missed shot and tip by Kuzma."
+  },
+  {
+    "timestamp": "20:08",
+    "key_player": "Draymond Green",
+    "play_type": "Block",
+    "description": "Draymond Green blocks a shot intended for Harrell."
+  },
+  {
+    "timestamp": "26:35",
+    "key_player": "Horton Tucker",
+    "play_type": "Offensive Foul",
+    "description": "Horton Tucker picks up an offensive foul while trying to flip the ball up."
+  },
+  {
+    "timestamp": "26:56",
+    "key_player": "Horton Tucker",
+    "play_type": "Block",
+    "description": "Wiggins attempts a slam, but it is blocked by Horton Tucker, who is fouled immediately after the block."
+  },
+  {
+    "timestamp": "28:36",
+    "key_player": "Andrew Wiggins",
+    "play_type": "Made field goal",
+    "description": "Andrew Wiggins makes a spin move and finishes with a layup, gaining nine points."
+  },
+  {
+    "timestamp": "28:50",
+    "key_player": "Toscano Anderson",
+    "play_type": "Turnover",
+    "description": "Toscano Anderson is double teamed and forced to take a tough shot, resulting in a turnover."
+  },
+  {
+    "timestamp": "33:03",
+    "key_player": "Draymond Green",
+    "play_type": "Pick and Roll",
+    "description": "Draymond Green successfully defends on a pick and roll against Dennis Schroeder, showing superior defensive ability."
+  },
+  {
+    "timestamp": "33:52",
+    "key_player": "Jordan Poole",
+    "play_type": "Made field goal",
+    "description": "Jordan Poole finishes at the rim for his second field goal, giving the Warriors a ten-point lead."
+  },
+  {
+    "timestamp": "34:14",
+    "key_player": "Caruso",
+    "play_type": "Made three-pointer",
+    "description": "Caruso knocks down a three-pointer after Schroeder fakes past him."
+  },
+  {
+    "timestamp": "35:40",
+    "key_player": "Stephen Curry",
+    "play_type": "Made three-pointer",
+    "description": "Stephen Curry hits a three-pointer from beyond the arc, extending the lead to ten points."
+  },
+  {
+    "timestamp": "36:08",
+    "key_player": "LeBron James",
+    "play_type": "Turnover",
+    "description": "LeBron James throws the ball away after leaning into the defense, resulting in a turnover for the Lakers."
+  },
+  {
+    "timestamp": "37:09",
+    "key_player": "Steph Curry",
+    "play_type": "Made three-pointer",
+    "description": "Steph Curry makes a back-to-back three-pointer, extending his score to 12 points and creating the largest lead of the first half."
+  },
+  {
+    "timestamp": "37:41",
+    "key_player": "Toscano Anderson",
+    "play_type": "Turnover",
+    "description": "Toscano Anderson is stripped by Caldwell Pope, leading to a forced turnover for the Warriors."
+  },
+  {
+    "timestamp": "38:28",
+    "key_player": "Draymond Green",
+    "play_type": "Made three-pointer",
+    "description": "Draymond Green assists Stephen Curry for a three-pointer, showcasing Golden State's offensive prowess."
+  },
+  {
+    "timestamp": "39:04",
+    "key_player": "Caldwell Pope",
+    "play_type": "Shooting foul",
+    "description": "Caldwell Pope is fouled while attempting to force a turnover, leading to free throws for the opposing team."
+  },
+  {
+    "timestamp": "42:38",
+    "key_player": "Looney",
+    "play_type": "Shooting Foul",
+    "description": "Looney is called for a push during Bazemore's three-point attempt, resulting in a shooting foul."
+  },
+  {
+    "timestamp": "46:12",
+    "key_player": "LeBron James",
+    "play_type": "Block",
+    "description": "James blocks a layup attempt by Green, leading to a foul and free throw."
+  },
+  {
+    "timestamp": "49:43",
+    "key_player": "Steph Curry",
+    "play_type": "Made three-pointer",
+    "description": "Curry steps back and makes a wide-open three-pointer."
+  },
+  {
+    "timestamp": "49:45",
+    "key_player": "Schroeder",
+    "play_type": "Shooting foul",
+    "description": "Schroeder commits a personal foul on Curry, resulting in three free throw attempts for Curry."
+  },
+  {
+    "timestamp": "51:46",
+    "key_player": "Looney",
+    "play_type": "Block",
+    "description": "Looney blocks Drummond's shot attempt."
+  },
+  {
+    "timestamp": "51:53",
+    "key_player": "Andrew Wiggins",
+    "play_type": "Made Field Goal",
+    "description": "Andrew Wiggins makes a step-back jumper over LeBron James, scoring two points."
+  },
+  {
+    "timestamp": "52:30",
+    "key_player": "Caldwell Pope",
+    "play_type": "Turnover",
+    "description": "Caldwell Pope steals a dangerous pass from Curry after a triple team, resulting in a turnover for the Warriors."
+  },
+  {
+    "timestamp": "52:58",
+    "key_player": "Bazemore",
+    "play_type": "Made three-pointer",
+    "description": "Bazemore makes a corner three-pointer for Golden State, extending their lead to seven points."
+  },
+  {
+    "timestamp": "53:39",
+    "key_player": "Caruso",
+    "play_type": "24-second violation",
+    "description": "Caruso commits a 24-second violation on a drive attempt, resulting in a turnover for Los Angeles."
+  },
+  {
+    "timestamp": "55:46",
+    "key_player": "Steph Curry",
+    "play_type": "Made three-pointer",
+    "description": "Steph Curry hits a three-pointer, extending the lead to 12 points."
+  },
+  {
+    "timestamp": "55:57",
+    "key_player": "Steph Curry",
+    "play_type": "Turnover",
+    "description": "Curry turns the ball over after it is knocked out of his hands by Caruso."
+  },
+  {
+    "timestamp": "59:54",
+    "key_player": "Tremont Green",
+    "play_type": "Block",
+    "description": "Tremont Green blocks a shot by Bazemore, showcasing outstanding defense."
+  },
+  {
+    "timestamp": "64:17",
+    "key_player": "LeBron James",
+    "play_type": "Shooting Fouls",
+    "description": "James attempted a bank shot that missed, and Kevon Looney could not secure the rebound."
+  },
+  {
+    "timestamp": "65:01",
+    "key_player": "Kuzma",
+    "play_type": "Made Field Goal",
+    "description": "Kuzma received a lob pass and laid the ball up for a made basket, giving the Lakers their first lead of the night."
+  },
+  {
+    "timestamp": "67:44",
+    "key_player": "Toscano Anderson",
+    "play_type": "Rebound",
+    "description": "Toscano Anderson grabs an offensive rebound after Caruso's drive misses."
+  },
+  {
+    "timestamp": "68:00",
+    "key_player": "Draymond Green",
+    "play_type": "Turnover",
+    "description": "Draymond Green attempted a difficult pass to Matthews but turned it over. The Warriors showed good transition defense."
+  },
+  {
+    "timestamp": "68:18",
+    "key_player": "Andrew Wiggins",
+    "play_type": "Offensive Foul",
+    "description": "Wiggins committed an offensive foul on Kuzma during a drive attempt."
+  },
+  {
+    "timestamp": "69:21",
+    "key_player": "Steph Curry",
+    "play_type": "Made three-pointer",
+    "description": "Steph Curry hits a six-pointer three-pointer, answering Anthony Davis' jump shot and increasing the Golden State lead."
+  },
+  {
+    "timestamp": "68:48",
+    "key_player": "Draymond Green",
+    "play_type": "Rebound",
+    "description": "Draymond Green secures the rebound after a tough fall-away shot by Kuzma."
+  },
+  {
+    "timestamp": "71:11",
+    "key_player": "Steph Curry",
+    "play_type": "Made field goal",
+    "description": "Curry drives inside and attempts a scoop layup, which misses."
+  },
+  {
+    "timestamp": "71:26",
+    "key_player": "Jordan Poole",
+    "play_type": "Turnover",
+    "description": "Jordan Poole attempts a jam but the ball is knocked loose out of bounds."
+  },
+  {
+    "timestamp": "74:14",
+    "key_player": "Andrew Wiggins",
+    "play_type": "Made field goal",
+    "description": "Wiggins draws contact, banks in a layup, and creates a chance for a three-point play."
+  },
+  {
+    "timestamp": "75:14",
+    "key_player": "Anthony Davis",
+    "play_type": "Made three-pointer",
+    "description": "Davis initially misses a three-pointer, but gets the offensive rebound and banks it home after significant contact."
+  },
+  {
+    "timestamp": "76:49",
+    "key_player": "Steph Curry",
+    "play_type": "Shooting Fouls",
+    "description": "Curry gets a foul while driving to the basket and attempts a line jumper which misses."
+  },
+  {
+    "timestamp": "77:05",
+    "key_player": "Schroeder",
+    "play_type": "Made Field Goal",
+    "description": "Schroeder drives and lays up successfully, putting the Warriors back up by one."
+  },
+  {
+    "timestamp": "79:25",
+    "key_player": "Caruso",
+    "play_type": "Made three-pointer",
+    "description": "James takes a short jumper that misses, Matthews grabs the rebound. Caruso then hits a corner three."
+  },
+  {
+    "timestamp": "79:50",
+    "key_player": "Anthony Davis",
+    "play_type": "Shooting foul",
+    "description": "Caruso is defended well by Green, forcing a turnover. Davis gets fouled on a runner after the turnover."
+  },
+  {
+    "timestamp": "81:49",
+    "key_player": "Draymond Green",
+    "play_type": "Shooting Foul",
+    "description": "Green picks up his fourth personal foul, resulting in James getting two free throws."
+  },
+  {
+    "timestamp": "83:27",
+    "key_player": "LeBron James",
+    "play_type": "Shooting foul",
+    "description": "James drives to the basket and gets fouled by the defender, who falls awkwardly into James. The foul results in two free throws for James, tying the game with 2:07 remaining."
+  },
+  {
+    "timestamp": "84:10",
+    "key_player": "LeBron James",
+    "play_type": "Shooting Foul",
+    "description": "LeBron James commits a loose ball foul."
+  },
+  {
+    "timestamp": "84:13",
+    "key_player": "Jordan Poole",
+    "play_type": "Rebound",
+    "description": "Jordan Poole pursues and secures a loose ball rebound."
+  },
+  {
+    "timestamp": "84:43",
+    "key_player": "Wes Matthews",
+    "play_type": "Turnover",
+    "description": "Wes Matthews draws an offensive foul on Draymond Green, resulting in Green picking up his fifth foul."
+  },
+  {
+    "timestamp": "85:18",
+    "key_player": "Anthony Davis",
+    "play_type": "Made Field Goal",
+    "description": "Caruso drives inside to Davis, who slams the ball home, giving the Lakers a two-point lead with one minute and a half remaining."
+  },
+  {
+    "timestamp": "87:53",
+    "key_player": "Steph Curry",
+    "play_type": "Shooting Foul",
+    "description": "Curry is called for a foul on LeBron James, who is in a foul situation and does not let them shoot a three."
+  }
+]
